@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+title: "Dead-Web Common Crawl: a longitudinal host-reachability panel (2018-2026)"
+message: "If you use this dataset, please cite it."
+authors: [{name: "Crawlora"}]
+license: CC-BY-4.0
+url: "https://github.com/Crawlora-org/dead-web-commoncrawl"

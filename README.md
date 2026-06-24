@@ -1,5 +1,10 @@
 # Dead-Web Common Crawl — a longitudinal host-reachability panel (2018–2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20814397.svg)](https://doi.org/10.5281/zenodo.20814397)
+&nbsp;·&nbsp; [Hugging Face](https://huggingface.co/datasets/crawlora-net/dead-web-commoncrawl)
+&nbsp;·&nbsp; [Kaggle](https://www.kaggle.com/datasets/plantpark/dead-web-commoncrawl)
+&nbsp;·&nbsp; License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
 An open dataset labeling the reachability of **172,959,928 registered domains** across **80 monthly
 Common Crawl archives** (CC-MAIN-2018-05 → CC-MAIN-2026-21), built from Common Crawl's `robotstxt`
 subset and **calibrated against a live re-probe** to separate genuinely-dead domains from those merely
@@ -49,6 +54,28 @@ blocking crawlers or dropped from the crawl.
 ## Built with
 The open-source **[crawlora-deadweb](https://github.com/Crawlora-org/crawlora-deadweb)** CLI (`cc`
 subcommands). Companion to the [Crawlora Dead-Web Index](https://crawlora.net/dead-web-index).
+
+## Mirrors
+- **Zenodo** (archival, DOI): https://doi.org/10.5281/zenodo.20814397
+- **Hugging Face**: https://huggingface.co/datasets/crawlora-net/dead-web-commoncrawl
+- **Kaggle**: https://www.kaggle.com/datasets/plantpark/dead-web-commoncrawl
+
+## Cite this dataset
+Please cite the concept DOI **[10.5281/zenodo.20814397](https://doi.org/10.5281/zenodo.20814397)** (always
+resolves to the latest version; this release is v1.0.0, DOI `10.5281/zenodo.20814398`):
+
+> Crawlora (2026). *Dead-Web Common Crawl: a longitudinal host-reachability panel (2018–2026)* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.20814397
+
+```bibtex
+@dataset{crawlora_dead_web_commoncrawl_2026,
+  author    = {Crawlora},
+  title     = {{Dead-Web Common Crawl: a longitudinal host-reachability panel (2018--2026)}},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.20814397},
+  url       = {https://doi.org/10.5281/zenodo.20814397}
+}
+```
 
 ## License
 Data: **CC BY 4.0**. Source: Common Crawl. See `LICENSE` · `CITATION.cff`.

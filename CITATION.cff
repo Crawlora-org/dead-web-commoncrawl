@@ -1,6 +1,25 @@
 cff-version: 1.2.0
 title: "Dead-Web Common Crawl: a longitudinal host-reachability panel (2018-2026)"
-message: "If you use this dataset, please cite it."
-authors: [{name: "Crawlora"}]
+message: "If you use this dataset, please cite it using the DOI below."
+type: dataset
+authors:
+  - name: "Crawlora"
+version: "1.0.0"
+date-released: "2026-06-24"
+doi: "10.5281/zenodo.20814397"
 license: CC-BY-4.0
 url: "https://github.com/Crawlora-org/dead-web-commoncrawl"
+repository-code: "https://github.com/Crawlora-org/dead-web-commoncrawl"
+keywords:
+  - "link rot"
+  - "dead web"
+  - "common crawl"
+  - "domain reachability"
+  - "web decay"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.20814397"
+    description: "Concept DOI (all versions) on Zenodo"
+  - type: doi
+    value: "10.5281/zenodo.20814398"
+    description: "Version DOI for this release (v1.0.0)"

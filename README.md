@@ -53,7 +53,7 @@ blocking crawlers or dropped from the crawl.
 
 ## Built with
 The open-source **[crawlora-deadweb](https://github.com/Crawlora-org/crawlora-deadweb)** CLI (`cc`
-subcommands). Companion to the [Crawlora Dead-Web Index](https://crawlora.net/dead-web-index).
+subcommands). Companion to the [Crawlora Dead-Web Index](https://crawlora.net/dead-web-index?utm_source=github&utm_medium=referral&utm_campaign=crawlora-deadweb).
 
 ## Mirrors
 - **Zenodo** (archival, DOI): https://doi.org/10.5281/zenodo.20814397
